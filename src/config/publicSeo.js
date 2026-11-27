@@ -40,6 +40,16 @@ export const PUBLIC_PAGES = [
     keywords: 'Punjab government exam blog, PSSSB recruitment blog, Elite Academy blog, exam preparation articles',
   },
   {
+    path: '/blog/anganwadi-mts-recruitment-2026',
+    title: 'Anganwadi MTS Recruitment 2026: 10th Pass, Age 18-33, Fee ₹300, Last Date 1 December',
+    description:
+      'Anganwadi MTS / Helper Recruitment 2026 through DSSSB: 10th pass can apply, age 18 to 33 years, fee ₹300, written exam, last date 01-12-2026.',
+    changefreq: 'daily',
+    priority: 0.98,
+    breadcrumb: 'Anganwadi MTS Recruitment 2026',
+    keywords: 'Anganwadi MTS Recruitment 2026, Anganwadi Recruitment 2026, Anganwadi Helper Recruitment 2026, DSSSB Anganwadi Recruitment 2026, ਆਂਗਣਵਾੜੀ ਭਰਤੀ 2026, Anganwadi Bharti 2026, Anganwadi MTS Last Date',
+  },
+  {
     path: '/blog/ppsc-senior-assistant-exam-postponed-2026',
     title: 'PPSC Senior Assistant Exam Postponed: New Date 17 January 2027 | Revised Schedule & Latest Update',
     description:

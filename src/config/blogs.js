@@ -1,5 +1,47 @@
 export const BLOG_POSTS = [
   {
+    slug: 'anganwadi-mts-recruitment-2026',
+    title: 'Anganwadi MTS Recruitment 2026: 10th Pass, Age 18-33, Fee ₹300, Last Date 1 December',
+    description: 'Anganwadi MTS / Helper Recruitment 2026 through DSSSB: 10th pass can apply, age 18 to 33 years, fee ₹300, written exam, last date 01-12-2026.',
+    excerpt: 'Anganwadi MTS / Helper Recruitment 2026 through DSSSB: 10th pass can apply, age 18 to 33 years, fee ₹300, written exam, last date 01-12-2026.',
+    date: '2026-11-27',
+    updatedDate: '2026-11-27',
+    readingTime: '4 min read',
+    author: 'Elite Academy Editorial Team',
+    category: 'Recruitment Update',
+    tags: [
+      'Anganwadi MTS Recruitment 2026',
+      'Anganwadi Recruitment 2026',
+      'Anganwadi Helper Recruitment 2026',
+      'DSSSB Anganwadi Recruitment 2026',
+    ],
+    keywords: [
+      'Anganwadi MTS Recruitment 2026',
+      'Anganwadi Recruitment 2026',
+      'Anganwadi Helper Recruitment 2026',
+      'DSSSB Anganwadi Recruitment 2026',
+      'ਆਂਗਣਵਾੜੀ ਭਰਤੀ 2026',
+      'Anganwadi Bharti 2026',
+      'Anganwadi MTS Last Date',
+    ],
+    heroBadge: 'Last Date: 1 December 2026',
+    relatedSlugs: ['punjab-government-group-d-recruitment-2026', 'ppsc-senior-assistant-exam-postponed-2026'],
+    faqs: [
+      {
+        question: 'What is the last date for Anganwadi MTS Recruitment 2026?',
+        answer: 'The last date to apply is 01 December 2026.',
+      },
+      {
+        question: 'What qualification is required?',
+        answer: 'Candidates who have passed 10th (Matric) can apply.',
+      },
+      {
+        question: 'What is the age limit and fee?',
+        answer: 'The age limit is 18 to 33 years and the application fee is ₹300.',
+      },
+    ],
+  },
+  {
     slug: 'ppsc-senior-assistant-exam-postponed-2026',
     title:
       'PPSC Senior Assistant Exam Postponed: New Exam Date 17 January 2027 (Advt. 202229 to 202236) | Revised Schedule & Latest Update',

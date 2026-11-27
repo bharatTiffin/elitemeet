@@ -156,6 +156,11 @@ const tocItems = [
 
 const relatedLinks = [
   {
+    title: 'Anganwadi MTS Recruitment 2026 (Last Date 1 December)',
+    path: '/blog/anganwadi-mts-recruitment-2026',
+    description: '10th pass, age 18 to 33, fee ₹300. Eligibility and key details.',
+  },
+  {
     title: 'PPSC Senior Assistant Exam Date 2026 (earlier schedule)',
     path: '/blog/ppsc-senior-assistant-exam-date-2026',
     description:
