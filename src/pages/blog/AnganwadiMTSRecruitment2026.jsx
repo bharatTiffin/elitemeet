@@ -128,6 +128,16 @@ const tocItems = [
 
 const relatedLinks = [
   {
+    title: 'MBSPSU Patiala Recruitment 2026 (Last Date 4 December)',
+    path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
+    description: 'Clerk, Lab Attendant, Junior Assistant and staff posts.',
+  },
+  {
+    title: 'CSIR MTS Recruitment 2026 (10th Pass)',
+    path: '/blog/csir-mts-security-assistant-recruitment-2026',
+    description: 'Security Officer, Security Assistant and MTS posts.',
+  },
+  {
     title: 'PPSC Senior Assistant Exam Postponed (New Date 17 Jan 2027)',
     path: '/blog/ppsc-senior-assistant-exam-postponed-2026',
     description: 'New exam date and revised schedule.',

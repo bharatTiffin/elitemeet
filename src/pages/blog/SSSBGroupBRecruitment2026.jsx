@@ -295,6 +295,16 @@ const tocItems = [
 
 const relatedLinks = [
   {
+    title: 'MBSPSU Patiala Recruitment 2026 (Last Date 4 December)',
+    path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
+    description: 'Clerk, Lab Attendant, Junior Assistant and staff posts.',
+  },
+  {
+    title: 'CSIR MTS Recruitment 2026 (10th Pass)',
+    path: '/blog/csir-mts-security-assistant-recruitment-2026',
+    description: 'Security Officer, Security Assistant and MTS posts.',
+  },
+  {
     title: 'Anganwadi MTS Recruitment 2026 (Last Date 1 December)',
     path: '/blog/anganwadi-mts-recruitment-2026',
     description: '10th pass, age 18 to 33, fee ₹300. Eligibility and key details.',

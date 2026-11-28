@@ -40,6 +40,24 @@ export const PUBLIC_PAGES = [
     keywords: 'Punjab government exam blog, PSSSB recruitment blog, Elite Academy blog, exam preparation articles',
   },
   {
+    path: '/blog/csir-mts-security-assistant-recruitment-2026',
+    title: "CSIR MTS Recruitment 2026: Security Officer, Security Assistant & MTS, 10th Pass, Age, Fee",
+    description: "CSIR MTS Recruitment 2026 for Security Officer, Security Assistant and MTS posts: 10th pass, age 18-25 (BC 28, SC 30), fee ₹800 / ₹300. CSIR ਭਰਤੀ 2026 details and preparation with Elite Academy.",
+    changefreq: 'daily',
+    priority: 0.98,
+    breadcrumb: "CSIR MTS Recruitment 2026",
+    keywords: "CSIR MTS Recruitment 2026, CSIR Recruitment 2026, CSIR Security Assistant Recruitment 2026, CSIR Security Officer Recruitment 2026, CSIR MTS Vacancy 2026, CSIR MTS Eligibility, CSIR MTS Age Limit, CSIR MTS Application Fee, CSIR MTS Qualification 10th Pass, CSIR MTS Apply Online, CSIR MTS Last Date, Multi Tasking Staff Recruitment 2026, Council of Scientific and Industrial Research Jobs, 10th Pass Central Government Job 2026, CSIR MTS ਭਰਤੀ 2026, CSIR MTS Exam Preparation",
+  },
+  {
+    path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
+    title: "MBSPSU Patiala Recruitment 2026: Clerk, Lab Attendant, Jr Assistant, Last Date 4 December",
+    description: "Punjab Sports University Patiala (MBSPSU) Recruitment 2026: Clerk, Lab Attendant, Junior Assistant and staff. 10+2 / Graduate / PG, age 18-37, apply online at mbspsu.ac.in by 04-12-2026.",
+    changefreq: 'daily',
+    priority: 0.98,
+    breadcrumb: "MBSPSU Patiala Recruitment 2026",
+    keywords: "MBSPSU Recruitment 2026, MBSPSU Patiala Recruitment 2026, Punjab Sports University Recruitment 2026, Punjab Sports University Patiala Clerk Recruitment, MBSPSU Clerk Vacancy 2026, MBSPSU Lab Attendant Recruitment 2026, MBSPSU Junior Assistant Recruitment 2026, Punjab Govt University Bharti 2026, Maharaja Bhupinder Singh Punjab Sports University Jobs, MBSPSU Last Date 4 December 2026, mbspsu.ac.in Apply Online, MBSPSU Eligibility and Age Limit, 12th Pass Government Job Punjab 2026, University Jobs Patiala Jalandhar Gurdaspur, ਪੰਜਾਬ ਸਪੋਰਟਸ ਯੂਨੀਵਰਸਿਟੀ ਭਰਤੀ 2026, MBSPSU Exam Preparation",
+  },
+  {
     path: '/blog/anganwadi-mts-recruitment-2026',
     title: 'Anganwadi MTS Recruitment 2026: 10th Pass, Age 18-33, Fee ₹300, Last Date 1 December',
     description:

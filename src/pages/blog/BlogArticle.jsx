@@ -70,6 +70,16 @@ export default function BlogArticle({ article, children, sections = [], faqItems
   ];
   const relatedLinks = [
     {
+      title: 'MBSPSU Patiala Recruitment 2026 (Last Date 4 December)',
+      path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
+      description: 'Clerk, Lab Attendant, Junior Assistant and staff posts.',
+    },
+    {
+      title: 'CSIR MTS Recruitment 2026 (10th Pass)',
+      path: '/blog/csir-mts-security-assistant-recruitment-2026',
+      description: 'Security Officer, Security Assistant and MTS posts.',
+    },
+    {
       title: 'PSSSB Coaching',
       path: '/psssb-coaching',
       description: 'Structured preparation for PSSSB aspirants with live classes, PYQs and mock tests.',

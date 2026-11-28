@@ -68,6 +68,8 @@ const CraftInstructor2026 = lazy(() => import('./pages/blog/CraftInstructor2026'
 const PPSCSeniorAssistant2026 = lazy(() => import('./pages/blog/PPSCSeniorAssistant2026'));
 const PPSCSeniorAssistantPostponed2026 = lazy(() => import('./pages/blog/PPSCSeniorAssistantPostponed2026'));
 const AnganwadiMTSRecruitment2026 = lazy(() => import('./pages/blog/AnganwadiMTSRecruitment2026'));
+const CSIRMTSRecruitment2026 = lazy(() => import('./pages/blog/CSIRMTSRecruitment2026'));
+const MBSPSURecruitment2026 = lazy(() => import('./pages/blog/MBSPSURecruitment2026'));
 const PunjabClerkRecruitment2026 = lazy(() => import('./pages/blog/PunjabClerkRecruitment2026'));
 const PunjabGovernmentGroupD2026 = lazy(() => import('./pages/blog/PunjabGovernmentGroupD2026'));
 const PunjabDistrictCourtClerk2026 = lazy(() => import('./pages/blog/PunjabDistrictCourtClerk2026'));
@@ -325,6 +327,18 @@ useEffect(() => {
               path="/blog/punjab-government-group-d-recruitment-2026"
               element={
                 <PunjabGovernmentGroupD2026 />
+              }
+            />
+            <Route
+              path="/blog/csir-mts-security-assistant-recruitment-2026"
+              element={
+                <CSIRMTSRecruitment2026 />
+              }
+            />
+            <Route
+              path="/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026"
+              element={
+                <MBSPSURecruitment2026 />
               }
             />
             <Route
