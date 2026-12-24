@@ -128,6 +128,11 @@ const tocItems = [
 
 const relatedLinks = [
   {
+    title: 'PSPCL Clerk Recruitment 2026 (450 Posts)',
+    path: '/blog/pspcl-clerk-recruitment-2026',
+    description: 'CRA 319/26: apply 29 December 2026 to 18 January 2027.',
+  },
+  {
     title: 'MBSPSU Patiala Recruitment 2026 (Last Date 4 December)',
     path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
     description: 'Clerk, Lab Attendant, Junior Assistant and staff posts.',

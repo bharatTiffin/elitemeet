@@ -49,6 +49,15 @@ export const PUBLIC_PAGES = [
     keywords: "CSIR MTS Recruitment 2026, CSIR Recruitment 2026, CSIR Security Assistant Recruitment 2026, CSIR Security Officer Recruitment 2026, CSIR MTS Vacancy 2026, CSIR MTS Eligibility, CSIR MTS Age Limit, CSIR MTS Application Fee, CSIR MTS Qualification 10th Pass, CSIR MTS Apply Online, CSIR MTS Last Date, Multi Tasking Staff Recruitment 2026, Council of Scientific and Industrial Research Jobs, 10th Pass Central Government Job 2026, CSIR MTS ਭਰਤੀ 2026, CSIR MTS Exam Preparation",
   },
   {
+    path: '/blog/pspcl-clerk-recruitment-2026',
+    title: "PSPCL Clerk Recruitment 2026: 450 Vacancies, Eligibility, Salary, Exam Pattern & Last Date (CRA 319/26)",
+    description: "PSPCL Clerk Recruitment 2026 (CRA 319/2026): 450 Clerk vacancies in Punjab State Power Corporation. Apply online at pspcl.in from 29 December 2026 to 18 January 2027. Graduate eligibility, pay ₹19,900, fee, CBT exam pattern and typing test.",
+    changefreq: 'daily',
+    priority: 0.98,
+    breadcrumb: 'PSPCL Clerk Recruitment 2026',
+    keywords: "PSPCL Clerk Recruitment 2026, PSPCL Clerk Vacancy 2026, PSPCL CRA 319/26, PSPCL Recruitment 2027, PSPCL Clerk 450 Posts, PSPCL Clerk Apply Online, PSPCL Clerk Last Date 18 January 2027, PSPCL Clerk Eligibility, PSPCL Clerk Salary 19900, PSPCL Clerk Exam Pattern, PSPCL Clerk Syllabus, PSPCL Clerk Typing Test, PSPCL Clerk Notification PDF, pspcl.in Recruitment, Punjab Powercom Clerk Bharti, ਪੀ.ਐਸ.ਪੀ.ਸੀ.ਐਲ ਕਲਰਕ ਭਰਤੀ 2026",
+  },
+  {
     path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
     title: "MBSPSU Patiala Recruitment 2026: Clerk, Lab Attendant, Jr Assistant, Last Date 4 December",
     description: "Punjab Sports University Patiala (MBSPSU) Recruitment 2026: Clerk, Lab Attendant, Junior Assistant and staff. 10+2 / Graduate / PG, age 18-37, apply online at mbspsu.ac.in by 04-12-2026.",

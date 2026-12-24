@@ -120,6 +120,11 @@ const blog = {
     { question: 'ਪੰਜਾਬ ਸਪੋਰਟਸ ਯੂਨੀਵਰਸਿਟੀ ਭਰਤੀ ਦੀ ਆਖ਼ਰੀ ਮਿਤੀ ਕੀ ਹੈ?', answer: 'ਅਪਲਾਈ ਕਰਨ ਦੀ ਆਖ਼ਰੀ ਮਿਤੀ 04-12-2026 ਹੈ।' },
   ],
   relatedLinks: [
+  {
+    title: 'PSPCL Clerk Recruitment 2026 (450 Posts)',
+    path: '/blog/pspcl-clerk-recruitment-2026',
+    description: 'CRA 319/26: apply 29 December 2026 to 18 January 2027.',
+  },
     { title: 'CSIR MTS Recruitment 2026', path: '/blog/csir-mts-security-assistant-recruitment-2026', description: 'Security Officer, Security Assistant and MTS for 10th pass.' },
     { title: 'Punjab District Court Clerk Recruitment 2026', path: '/blog/punjab-district-court-clerk-recruitment-2026', description: 'Clerk recruitment guide for Punjab candidates.' },
     { title: 'Test Series', path: '/test-series', description: 'Mock tests with subject-wise and full-length practice.' },

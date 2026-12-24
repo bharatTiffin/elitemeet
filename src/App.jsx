@@ -76,6 +76,7 @@ const PunjabDistrictCourtClerk2026 = lazy(() => import('./pages/blog/PunjabDistr
 const SSSBGroupBRecruitment2026 = lazy(() => import('./pages/blog/SSSBGroupBRecruitment2026'));
 const SSSBGroupCRecruitment2026 = lazy(() => import('./pages/blog/SSSBGroupCRecruitment2026'));
 const SSSBExamDate2026 = lazy(() => import('./pages/blog/SSSBExamDate2026'));
+const PSPCLClerkRecruitment2026 = lazy(() => import('./pages/blog/PSPCLClerkRecruitment2026'));
 
 function ExamLandingFallback() {
   return (
@@ -303,6 +304,12 @@ useEffect(() => {
               path="/blog"
               element={
                 <BlogHome />
+              }
+            />
+            <Route
+              path="/blog/pspcl-clerk-recruitment-2026"
+              element={
+                <PSPCLClerkRecruitment2026 />
               }
             />
             <Route

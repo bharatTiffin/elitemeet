@@ -118,6 +118,11 @@ const blog = {
     { question: 'CSIR MTS ਭਰਤੀ ਲਈ ਯੋਗਤਾ ਕੀ ਹੈ?', answer: 'ਯੋਗਤਾ 10ਵੀਂ ਪਾਸ ਹੈ।' },
   ],
   relatedLinks: [
+  {
+    title: 'PSPCL Clerk Recruitment 2026 (450 Posts)',
+    path: '/blog/pspcl-clerk-recruitment-2026',
+    description: 'CRA 319/26: apply 29 December 2026 to 18 January 2027.',
+  },
     { title: 'MBSPSU Patiala Recruitment 2026 (Last Date 4 December)', path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026', description: 'Clerk, Lab Attendant, Junior Assistant and staff posts.' },
     { title: 'Anganwadi MTS Recruitment 2026', path: '/blog/anganwadi-mts-recruitment-2026', description: '10th pass, age 18 to 33, last date 1 December.' },
     { title: 'Test Series', path: '/test-series', description: 'Mock tests with subject-wise and full-length practice.' },

@@ -1,5 +1,25 @@
 export const BLOG_POSTS = [
   {
+    slug: 'pspcl-clerk-recruitment-2026',
+    title: "PSPCL Clerk Recruitment 2026: 450 Vacancies, Eligibility, Salary, Exam Pattern & Last Date (CRA 319/26)",
+    description: "PSPCL Clerk Recruitment 2026 (CRA 319/2026): 450 Clerk vacancies in Punjab State Power Corporation. Apply online at pspcl.in from 29 December 2026 to 18 January 2027. Graduate eligibility, pay ₹19,900, fee, CBT exam pattern and typing test.",
+    excerpt: "PSPCL Clerk Recruitment 2026 (CRA 319/2026): 450 Clerk vacancies in Punjab State Power Corporation. Apply online at pspcl.in from 29 December 2026 to 18 January 2027. Graduate eligibility, pay ₹19,900, fee, CBT exam pattern and typing test.",
+    date: '2026-12-24',
+    updatedDate: '2026-12-24',
+    readingTime: '10 min read',
+    author: 'Elite Academy Editorial Team',
+    category: 'Recruitment Update',
+    tags: ["PSPCL Clerk Recruitment 2026", "PSPCL Jobs", "Punjab Government Clerk Jobs", "CRA 319/26"],
+    keywords: ["PSPCL Clerk Recruitment 2026", "PSPCL Clerk Vacancy 2026", "PSPCL CRA 319/26", "PSPCL Recruitment 2027", "PSPCL Clerk 450 Posts", "PSPCL Clerk Apply Online", "PSPCL Clerk Last Date 18 January 2027", "PSPCL Clerk Eligibility", "PSPCL Clerk Salary 19900", "PSPCL Clerk Exam Pattern", "PSPCL Clerk Syllabus", "PSPCL Clerk Typing Test", "PSPCL Clerk Notification PDF", "pspcl.in Recruitment", "Punjab Powercom Clerk Bharti", "ਪੀ.ਐਸ.ਪੀ.ਸੀ.ਐਲ ਕਲਰਕ ਭਰਤੀ 2026"],
+    heroBadge: 'Last Date: 18 January 2027',
+    relatedSlugs: ['punjab-clerk-recruitment-2026', 'punjab-district-court-clerk-recruitment-2026'],
+    faqs: [
+      { question: "How many PSPCL Clerk vacancies are there?", answer: "450 Clerk posts under CRA 319/2026, of which 159 are reserved for women of Punjab domicile." },
+      { question: "What is the last date to apply for PSPCL Clerk 2026?", answer: "Apply online by 18 January 2027. The last date to deposit the fee is 23 January 2027." },
+      { question: "What qualification is required?", answer: "A Bachelor's degree, a 120-hour computer course or DOEACC O level (with exemption for those who studied computers in their degree), and matric-level Punjabi." },
+    ],
+  },
+  {
     slug: 'mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
     title: "MBSPSU Patiala Recruitment 2026: Clerk, Lab Attendant, Jr Assistant, Last Date 4 December",
     description: "Punjab Sports University Patiala (MBSPSU) Recruitment 2026: Clerk, Lab Attendant, Junior Assistant and staff. 10+2 / Graduate / PG, age 18-37, apply online at mbspsu.ac.in by 04-12-2026.",
