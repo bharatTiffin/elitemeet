@@ -240,6 +240,11 @@ const tocItems = [
 
 const relatedLinks = [
   {
+    title: 'Punjab Master Cadre Recruitment 2026 (5051 Posts)',
+    path: '/blog/punjab-master-cadre-recruitment-2026',
+    description: 'Subject-wise vacancy list and detailed advertisement date.',
+  },
+  {
     title: 'Punjab Clerk Recruitment 2026 (SSSB)',
     path: '/blog/punjab-clerk-recruitment-2026',
     description: 'SSS Board Advertisement 02/2026 for Clerk (Common Cadre) vacancies.',

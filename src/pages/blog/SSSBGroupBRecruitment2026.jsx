@@ -295,6 +295,11 @@ const tocItems = [
 
 const relatedLinks = [
   {
+    title: 'Punjab Master Cadre Recruitment 2026 (5051 Posts)',
+    path: '/blog/punjab-master-cadre-recruitment-2026',
+    description: 'Subject-wise vacancy list and detailed advertisement date.',
+  },
+  {
     title: 'PSPCL Clerk Recruitment 2026 (450 Posts)',
     path: '/blog/pspcl-clerk-recruitment-2026',
     description: 'CRA 319/26: apply 29 December 2026 to 18 January 2027.',

@@ -1,5 +1,25 @@
 export const BLOG_POSTS = [
   {
+    slug: 'punjab-master-cadre-recruitment-2026',
+    title: "Punjab Master Cadre Recruitment 2026: 5051 Posts, Subject-wise Vacancy, Detailed Advertisement on 31 December",
+    description: "Punjab Education Department Master Cadre Recruitment 2026: 5051 posts. Social Studies 1293, Science 783, Maths 721, Punjabi 627, English 524 and more. Detailed advertisement on 31-12-2026 at erd.punjab.gov.in.",
+    excerpt: "Punjab Education Department Master Cadre Recruitment 2026: 5051 posts. Social Studies 1293, Science 783, Maths 721, Punjabi 627, English 524 and more. Detailed advertisement on 31-12-2026 at erd.punjab.gov.in.",
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    readingTime: '5 min read',
+    author: 'Elite Academy Editorial Team',
+    category: 'Recruitment Update',
+    tags: ["Punjab Master Cadre Recruitment 2026", "Punjab Master Cadre 5051 Posts", "Master Cadre Vacancy 2026 Punjab", "Punjab Education Department Recruitment 2026"],
+    keywords: ["Punjab Master Cadre Recruitment 2026", "Punjab Master Cadre 5051 Posts", "Master Cadre Vacancy 2026 Punjab", "Punjab Education Department Recruitment 2026", "Punjab Master Cadre Subject Wise Vacancy", "Master Cadre Social Studies 1293 Posts", "Master Cadre Science 783 Posts", "Master Cadre Maths 721 Posts", "Punjab Master Cadre Punjabi 627 Posts", "Punjab Special Educator Teacher 550 Posts", "Punjab Teacher Recruitment 2026", "erd.punjab.gov.in", "Directorate Recruitment Education Punjab", "Punjab Master Cadre Notification 2026", "Punjab Master Cadre Eligibility", "ਮਾਸਟਰ ਕਾਡਰ ਭਰਤੀ 2026"],
+    heroBadge: "Detailed Advertisement: 31 December 2026",
+    relatedSlugs: ['pspcl-clerk-recruitment-2026', 'punjab-government-group-d-recruitment-2026'],
+    faqs: [
+      { question: "How many posts are there in Punjab Master Cadre Recruitment 2026?", answer: "A total of 5051 Master Cadre posts in the Education Department, Punjab." },
+      { question: "What is the subject-wise vacancy for Master Cadre 2026?", answer: "Social Studies 1293, Science 783, Maths 721, Punjabi 627, English 524, Special Educator Teacher 550, Physical Education 364, Hindi 153, Sanskrit 23, Home Science 10 and Music 3." },
+      { question: "When will the detailed advertisement come out?", answer: "It will be uploaded on 31 December 2026 on www.erd.punjab.gov.in." },
+    ],
+  },
+  {
     slug: 'pspcl-clerk-recruitment-2026',
     title: "PSPCL Clerk Recruitment 2026: 450 Vacancies, Eligibility, Salary, Exam Pattern & Last Date (CRA 319/26)",
     description: "PSPCL Clerk Recruitment 2026 (CRA 319/2026): 450 Clerk vacancies in Punjab State Power Corporation. Apply online at pspcl.in from 29 December 2026 to 18 January 2027. Graduate eligibility, pay ₹19,900, fee, CBT exam pattern and typing test.",

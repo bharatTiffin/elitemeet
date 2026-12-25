@@ -70,6 +70,11 @@ export default function BlogArticle({ article, children, sections = [], faqItems
   ];
   const relatedLinks = [
     {
+      title: 'Punjab Master Cadre Recruitment 2026 (5051 Posts)',
+      path: '/blog/punjab-master-cadre-recruitment-2026',
+      description: 'Subject-wise vacancy list and detailed advertisement date.',
+    },
+    {
       title: 'MBSPSU Patiala Recruitment 2026 (Last Date 4 December)',
       path: '/blog/mbspsu-patiala-clerk-lab-attendant-recruitment-2026',
       description: 'Clerk, Lab Attendant, Junior Assistant and staff posts.',

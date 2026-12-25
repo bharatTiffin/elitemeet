@@ -76,7 +76,7 @@ export default function PosterRecruitmentPage({ blog }) {
     { id: 'punjabi', title: 'ਪੰਜਾਬੀ ਵਿੱਚ ਜਾਣਕਾਰੀ' },
     { id: 'preparation', title: 'Exam Preparation' },
     { id: 'faq', title: 'Frequently Asked Questions' },
-  ];
+  ].filter((item) => !(blog.noEnroll && item.id === 'preparation'));
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -168,7 +168,13 @@ export default function PosterRecruitmentPage({ blog }) {
                 <span>5 min read</span>
               </div>
               <div className="flex flex-wrap gap-3">
-                <Link to="/online-coaching" className={primaryButton}>Enroll in Elite Academy</Link>
+                {blog.noEnroll ? (
+                  <a href={blog.officialUrl} target="_blank" rel="noreferrer" className={primaryButton}>
+                    Official Website
+                  </a>
+                ) : (
+                  <Link to="/online-coaching" className={primaryButton}>Enroll in Elite Academy</Link>
+                )}
                 <a href="#apply" className={secondaryButton}>How to Apply</a>
                 <button type="button" onClick={handleShare} className={secondaryButton}>
                   {copied ? 'Link copied' : 'Share this article'}
@@ -222,6 +228,7 @@ export default function PosterRecruitmentPage({ blog }) {
                 {toc}
               </section>
 
+              {!blog.noEnroll && (
               <section className={ctaCardClass}>
                 <h2 className="text-xl font-semibold text-white sm:text-2xl">Enroll in Elite Academy and Start Preparing</h2>
                 <p className="mt-2 leading-7 text-slate-300">{blog.prepNote}</p>
@@ -237,6 +244,7 @@ export default function PosterRecruitmentPage({ blog }) {
                 </div>
                 <Link to="/online-coaching" className={`${primaryButton} mt-6`}>View Courses &amp; Enroll Online →</Link>
               </section>
+              )}
 
               <section id="details" className={cardClass}>
                 <h2 className="text-2xl font-semibold text-white">{blog.shortName} Details</h2>
@@ -259,6 +267,7 @@ export default function PosterRecruitmentPage({ blog }) {
                 </div>
               </section>
 
+              {!blog.noEnroll && (
               <section className={ctaCardClass}>
                 <p className="leading-7 text-slate-200">
                   <strong className="text-white">Want this government job?</strong> Enroll in Elite Academy and talk to
@@ -266,12 +275,14 @@ export default function PosterRecruitmentPage({ blog }) {
                 </p>
                 <EnrollButtons />
               </section>
+              )}
 
               <BulletCard id="eligibility" title={blog.eligibility.title} items={blog.eligibility.items} />
               <BulletCard id="apply" title={`How to Apply for ${blog.shortName}`} items={blog.applySteps} ordered />
               <BulletCard id="documents" title="Documents to Keep Ready" items={blog.documents} />
               <BulletCard id="punjabi" title={blog.punjabi.title} items={blog.punjabi.items} lang="pa" />
 
+              {!blog.noEnroll && (
               <section id="preparation" className={ctaCardClass}>
                 <h2 className="text-2xl font-semibold text-white">Prepare With Elite Academy</h2>
                 <p className="mt-3 leading-8 text-slate-300">
@@ -297,6 +308,7 @@ export default function PosterRecruitmentPage({ blog }) {
                   </a>
                 </div>
               </section>
+              )}
 
               <section id="faq" className={cardClass}>
                 <h2 className="text-2xl font-semibold text-white">Frequently Asked Questions</h2>
@@ -340,7 +352,13 @@ export default function PosterRecruitmentPage({ blog }) {
               <section className={ctaCardClass}>
                 <h2 className="text-lg font-semibold text-white">{blog.badge}</h2>
                 <p className="mt-2 text-sm leading-6 text-slate-400">{blog.shortName}</p>
-                <EnrollButtons />
+                {blog.noEnroll ? (
+                  <a href={blog.officialUrl} target="_blank" rel="noreferrer" className={`${primaryButton} mt-5`}>
+                    Official Website
+                  </a>
+                ) : (
+                  <EnrollButtons />
+                )}
               </section>
             </aside>
           </div>
