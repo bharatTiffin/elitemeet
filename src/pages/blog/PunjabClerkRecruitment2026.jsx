@@ -230,6 +230,11 @@ const prepSubjects = [
 
 const relatedLinks = [
   {
+    title: 'Latest Govt Vacancies January 2027 (2425 Posts)',
+    path: '/blog/latest-government-vacancies-january-2027',
+    description: 'UIIC, NABARD, PSPCL, OICL, SEBI and PSTCL with last dates.',
+  },
+  {
     title: 'Punjab Master Cadre Recruitment 2026 (5051 Posts)',
     path: '/blog/punjab-master-cadre-recruitment-2026',
     description: 'Subject-wise vacancy list and detailed advertisement date.',

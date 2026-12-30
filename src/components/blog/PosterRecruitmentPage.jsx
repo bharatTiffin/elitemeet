@@ -69,6 +69,7 @@ export default function PosterRecruitmentPage({ blog }) {
   const keywordText = blog.keywords.join(', ');
 
   const tocItems = [
+    ...(blog.jobs ? [{ id: 'vacancies', title: 'Vacancy List (All Posts)' }] : []),
     { id: 'details', title: 'Recruitment Details' },
     { id: 'eligibility', title: blog.eligibility.title },
     { id: 'apply', title: 'How to Apply' },
@@ -102,6 +103,21 @@ export default function PosterRecruitmentPage({ blog }) {
     datePublished: blog.published,
     dateModified: blog.published,
   };
+
+  const itemListSchema = blog.jobs
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: blog.title,
+        numberOfItems: blog.jobs.length,
+        itemListElement: blog.jobs.map((job, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: `${job.org} - ${job.post} (${job.vacancies} vacancies)`,
+          ...(job.guide ? { url: getCanonicalUrl(job.guide) } : {}),
+        })),
+      }
+    : null;
 
   const handleShare = () => {
     if (navigator.share) {
@@ -138,7 +154,7 @@ export default function PosterRecruitmentPage({ blog }) {
         article
         section="Recruitment Update"
         tags={blog.keywords.slice(0, 4)}
-        extraSchema={[articleSchema, getFaqSchema(blog.faqs), webPageSchema, getOrganizationSchema()].filter(Boolean)}
+        extraSchema={[articleSchema, getFaqSchema(blog.faqs), webPageSchema, itemListSchema, getOrganizationSchema()].filter(Boolean)}
       />
 
       <div className="min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.2),_transparent_45%),linear-gradient(135deg,_#020617_0%,_#0f172a_100%)] text-white">
@@ -160,6 +176,11 @@ export default function PosterRecruitmentPage({ blog }) {
               </span>
               <h1 className="text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">{blog.heading}</h1>
               <p className="max-w-3xl text-lg leading-8 text-slate-300">{blog.description}</p>
+              {blog.quickAnswer && (
+                <p className="max-w-3xl rounded-2xl border border-blue-400/30 bg-blue-600/10 p-4 text-base leading-7 text-slate-200">
+                  <strong className="text-white">Quick answer:</strong> {blog.quickAnswer}
+                </p>
+              )}
               <div className="flex flex-wrap items-center gap-4 text-sm text-slate-400">
                 <span>By Elite Academy Editorial Team</span>
                 <span>•</span>
@@ -244,6 +265,42 @@ export default function PosterRecruitmentPage({ blog }) {
                 </div>
                 <Link to="/online-coaching" className={`${primaryButton} mt-6`}>View Courses &amp; Enroll Online →</Link>
               </section>
+              )}
+
+              {blog.jobs && (
+                <section id="vacancies" className={cardClass}>
+                  <h2 className="text-2xl font-semibold text-white">{blog.jobsTitle}</h2>
+                  <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    {blog.jobs.map((job) => (
+                      <div key={job.org} className="rounded-2xl border border-white/10 bg-slate-900/70 p-4">
+                        <h3 className="text-lg font-semibold text-white">{job.org}</h3>
+                        <p className="mt-1 text-sm font-medium text-blue-300">{job.post}</p>
+                        <p className="mt-3 text-3xl font-bold text-amber-300">
+                          {job.vacancies} <span className="text-sm font-medium text-slate-400">vacancies</span>
+                        </p>
+                        <dl className="mt-3 space-y-1 text-sm text-slate-300">
+                          <div className="flex justify-between gap-3">
+                            <dt className="text-slate-400">Last date</dt>
+                            <dd className="text-right font-semibold text-white">{job.lastDate}</dd>
+                          </div>
+                          <div className="flex justify-between gap-3">
+                            <dt className="text-slate-400">Qualification</dt>
+                            <dd className="text-right">{job.qualification}</dd>
+                          </div>
+                          <div className="flex justify-between gap-3">
+                            <dt className="text-slate-400">Age limit</dt>
+                            <dd className="text-right">{job.age}</dd>
+                          </div>
+                        </dl>
+                        {job.guide && (
+                          <Link to={job.guide} className="mt-4 inline-block text-sm font-semibold text-blue-300 underline">
+                            Read full guide →
+                          </Link>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </section>
               )}
 
               <section id="details" className={cardClass}>

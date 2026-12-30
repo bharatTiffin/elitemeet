@@ -58,6 +58,15 @@ export const PUBLIC_PAGES = [
     keywords: "Punjab Master Cadre Recruitment 2026, Punjab Master Cadre 5051 Posts, Master Cadre Vacancy 2026 Punjab, Punjab Education Department Recruitment 2026, Punjab Master Cadre Subject Wise Vacancy, Master Cadre Social Studies 1293 Posts, Master Cadre Science 783 Posts, Master Cadre Maths 721 Posts, Punjab Master Cadre Punjabi 627 Posts, Punjab Special Educator Teacher 550 Posts, Punjab Teacher Recruitment 2026, erd.punjab.gov.in, Directorate Recruitment Education Punjab, Punjab Master Cadre Notification 2026, Punjab Master Cadre Eligibility, ਮਾਸਟਰ ਕਾਡਰ ਭਰਤੀ 2026",
   },
   {
+    path: '/blog/latest-government-vacancies-january-2027',
+    title: "Latest Govt Vacancies January 2027: UIIC, NABARD, PSPCL, OICL, SEBI, PSTCL (2425 Posts) | Last Dates",
+    description: "Latest govt jobs January 2027: UIIC Assistant 400, NABARD Grade-A 158, PSPCL Clerk 450, OICL AO 596, SEBI Grade-A 184, PSTCL 637 posts. Graduates can apply. Last dates, age limit and eligibility for Punjab candidates.",
+    changefreq: 'daily',
+    priority: 0.98,
+    breadcrumb: 'Latest Govt Vacancies January 2027',
+    keywords: "Latest Govt Vacancies January 2027, Government Jobs January 2027, Govt Jobs for Graduates January 2027, Punjab Government Jobs January 2027, UIIC Assistant Recruitment 2027, UIIC Assistant 400 Posts, NABARD Grade A Recruitment 2027, NABARD Assistant Manager 158 Posts, PSPCL Clerk Recruitment 2027, OICL Administrative Officer Recruitment 2027, OICL AO 596 Posts, SEBI Grade A Officer 2027 184 Posts, PSTCL Recruitment 2027, PSTCL Clerk JE 637 Posts, Bank and Insurance Jobs January 2027, Graduate Government Jobs Last Date January 2027, ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ ਜਨਵਰੀ 2027",
+  },
+  {
     path: '/blog/pspcl-clerk-recruitment-2026',
     title: "PSPCL Clerk Recruitment 2026: 450 Vacancies, Eligibility, Salary, Exam Pattern & Last Date (CRA 319/26)",
     description: "PSPCL Clerk Recruitment 2026 (CRA 319/2026): 450 Clerk vacancies in Punjab State Power Corporation. Apply online at pspcl.in from 29 December 2026 to 18 January 2027. Graduate eligibility, pay ₹19,900, fee, CBT exam pattern and typing test.",

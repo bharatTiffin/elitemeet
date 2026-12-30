@@ -1,5 +1,25 @@
 export const BLOG_POSTS = [
   {
+    slug: 'latest-government-vacancies-january-2027',
+    title: "Latest Govt Vacancies January 2027: UIIC, NABARD, PSPCL, OICL, SEBI, PSTCL (2425 Posts) | Last Dates",
+    description: "Latest govt jobs January 2027: UIIC Assistant 400, NABARD Grade-A 158, PSPCL Clerk 450, OICL AO 596, SEBI Grade-A 184, PSTCL 637 posts. Graduates can apply. Last dates, age limit and eligibility for Punjab candidates.",
+    excerpt: "Latest govt jobs January 2027: UIIC Assistant 400, NABARD Grade-A 158, PSPCL Clerk 450, OICL AO 596, SEBI Grade-A 184, PSTCL 637 posts. Graduates can apply. Last dates, age limit and eligibility for Punjab candidates.",
+    date: '2026-12-25',
+    updatedDate: '2026-12-25',
+    readingTime: '5 min read',
+    author: 'Elite Academy Editorial Team',
+    category: 'Recruitment Update',
+    tags: ["Latest Govt Vacancies January 2027", "Government Jobs January 2027", "Govt Jobs for Graduates January 2027", "Punjab Government Jobs January 2027"],
+    keywords: ["Latest Govt Vacancies January 2027", "Government Jobs January 2027", "Govt Jobs for Graduates January 2027", "Punjab Government Jobs January 2027", "UIIC Assistant Recruitment 2027", "UIIC Assistant 400 Posts", "NABARD Grade A Recruitment 2027", "NABARD Assistant Manager 158 Posts", "PSPCL Clerk Recruitment 2027", "OICL Administrative Officer Recruitment 2027", "OICL AO 596 Posts", "SEBI Grade A Officer 2027 184 Posts", "PSTCL Recruitment 2027", "PSTCL Clerk JE 637 Posts", "Bank and Insurance Jobs January 2027", "Graduate Government Jobs Last Date January 2027", "ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ ਜਨਵਰੀ 2027"],
+    heroBadge: "First Last Date: 11 January 2027",
+    relatedSlugs: ['pspcl-clerk-recruitment-2026', 'punjab-master-cadre-recruitment-2026'],
+    faqs: [
+      { question: "Which government jobs are open in January 2027?", answer: "UIIC Assistant (400), NABARD Assistant Manager Grade-A (158), PSPCL Clerk (450), OICL Administrative Officer (596), SEBI Grade-A Officer (184, notification soon) and PSTCL Clerk, JE, HR and Accounts Officer (637)." },
+      { question: "How many total vacancies are there in January 2027?", answer: "2425 vacancies across the six recruitments, including 184 SEBI posts whose notification is awaited." },
+      { question: "What is the last date for UIIC Assistant Recruitment 2027?", answer: "The last date is 14 January 2027. There are 400 vacancies, graduation is required and age is 21 to 30 years." },
+    ],
+  },
+  {
     slug: 'punjab-master-cadre-recruitment-2026',
     title: "Punjab Master Cadre Recruitment 2026: 5051 Posts, Subject-wise Vacancy, Detailed Advertisement on 31 December",
     description: "Punjab Education Department Master Cadre Recruitment 2026: 5051 posts. Social Studies 1293, Science 783, Maths 721, Punjabi 627, English 524 and more. Detailed advertisement on 31-12-2026 at erd.punjab.gov.in.",

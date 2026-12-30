@@ -1,0 +1,146 @@
+import PosterRecruitmentPage from '../../components/blog/PosterRecruitmentPage';
+
+const blog = {
+  slug: 'latest-government-vacancies-january-2027',
+  shortName: 'Latest Govt Vacancies January 2027',
+  jobsTitle: 'Government Vacancies January 2027: Full List with Last Dates',
+  title:
+    'Latest Govt Vacancies January 2027: UIIC, NABARD, PSPCL, OICL, SEBI, PSTCL (2425 Posts) | Last Dates',
+  heading:
+    'Latest Government Vacancies January 2027: UIIC, NABARD, PSPCL, OICL, SEBI & PSTCL, 2425 Posts',
+  description:
+    'Latest govt jobs January 2027: UIIC Assistant 400, NABARD Grade-A 158, PSPCL Clerk 450, OICL AO 596, SEBI Grade-A 184, PSTCL 637 posts. Graduates can apply. Last dates, age limit and eligibility for Punjab candidates.',
+  quickAnswer:
+    'Six major government jobs are open to graduates in January 2027, with 2425 vacancies in total: UIIC Assistant (400, last date 14 Jan), NABARD Grade-A (158, 11 Jan), PSPCL Clerk (450, 18 Jan), OICL Administrative Officer (596, 12 Jan), SEBI Grade-A (184, notification soon) and PSTCL Clerk, JE and other posts (637, 4 Feb).',
+  published: '2026-12-30',
+  publishedLabel: '30 December 2026',
+  badge: 'First Last Date: 11 January 2027',
+  image: {
+    src: '/latest-govt-vacancies-january-2027.jpg',
+    alt: 'Latest government vacancies January 2027 poster: UIIC Assistant 400, NABARD Assistant Manager 158, PSPCL Clerk 450, OICL Administrative Officer 596, SEBI Grade-A 184, PSTCL 637 posts with last dates',
+    width: 1133,
+    height: 995,
+  },
+  keywords: [
+    'Latest Govt Vacancies January 2027',
+    'Government Jobs January 2027',
+    'Govt Jobs for Graduates January 2027',
+    'Punjab Government Jobs January 2027',
+    'UIIC Assistant Recruitment 2027',
+    'UIIC Assistant 400 Posts',
+    'NABARD Grade A Recruitment 2027',
+    'NABARD Assistant Manager 158 Posts',
+    'PSPCL Clerk Recruitment 2027',
+    'OICL Administrative Officer Recruitment 2027',
+    'OICL AO 596 Posts',
+    'SEBI Grade A Officer 2027 184 Posts',
+    'PSTCL Recruitment 2027',
+    'PSTCL Clerk JE 637 Posts',
+    'Bank and Insurance Jobs January 2027',
+    'Graduate Government Jobs Last Date January 2027',
+    'ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ ਜਨਵਰੀ 2027',
+  ],
+  quickSummary: [
+    { label: 'Total Vacancies', value: '2425 (6 recruitments)', highlight: true },
+    { label: 'Qualification', value: 'Graduation (for all listed posts)' },
+    { label: 'Earliest Last Date', value: '11 January 2027 (NABARD)', highlight: true },
+    { label: 'Latest Last Date', value: '4 February 2027 (PSTCL)' },
+    { label: 'Biggest Recruitment', value: 'PSTCL: 637 posts' },
+    { label: 'Punjab Jobs', value: 'PSPCL 450, PSTCL 637' },
+    { label: 'Insurance Jobs', value: 'UIIC 400, OICL 596' },
+    { label: 'Notification Awaited', value: 'SEBI Grade-A (184)' },
+  ],
+  prepNote:
+    'Most of these jobs test the same core subjects. Build them now and one preparation covers several exams:',
+  prepSubjects: ['Quantitative Aptitude', 'Reasoning', 'English Language', 'General Awareness', 'Current Affairs', 'Computer Awareness'],
+  intro: [
+    'January 2027 brings six government recruitments for graduates: United India Insurance (UIIC), NABARD, Punjab State Power Corporation (PSPCL), Oriental Insurance (OICL), SEBI and Punjab State Transmission Corporation (PSTCL). Together they have 2425 vacancies.',
+    'The first deadline is NABARD Assistant Manager (Grade-A) on 11 January 2027, followed by OICL on 12 January, UIIC on 14 January and PSPCL on 18 January. PSTCL closes on 4 February 2027. SEBI Grade-A has 184 vacancies, but its notification is still to come.',
+    'Punjab candidates have two local options in this list: PSPCL Clerk (450 posts, age 18 to 37) and PSTCL (637 posts for Clerk, JE, HR and Accounts Officer). Read each official notification before applying.',
+  ],
+  jobs: [
+    { org: 'NABARD', post: 'Assistant Manager (Grade-A)', vacancies: '158', lastDate: '11 January 2027', qualification: 'Graduation', age: '21 to 30 years' },
+    { org: 'Oriental Insurance (OICL)', post: 'Administrative Officer (AO)', vacancies: '596', lastDate: '12 January 2027', qualification: 'Graduation', age: '21 to 30 years' },
+    { org: 'United India Insurance (UIIC)', post: 'Assistant', vacancies: '400', lastDate: '14 January 2027', qualification: 'Graduation', age: '21 to 30 years' },
+    { org: 'PSPCL (Punjab)', post: 'Clerk', vacancies: '450', lastDate: '18 January 2027', qualification: 'Graduation', age: '18 to 37 years', guide: '/blog/pspcl-clerk-recruitment-2026' },
+    { org: 'PSTCL (Punjab)', post: 'Clerk, JE, HR & Accounts Officer', vacancies: '637', lastDate: '4 February 2027', qualification: 'Graduation (check post-wise)', age: 'As per notification' },
+    { org: 'SEBI', post: 'Grade-A Officer', vacancies: '184', lastDate: 'Notification soon', qualification: 'See notification', age: 'See notification' },
+  ],
+  detailRows: [
+    ['Month', 'January 2027'],
+    ['Total vacancies (all six)', '2425 (400 + 158 + 450 + 596 + 184 + 637)'],
+    ['UIIC Assistant', '400 posts, last date 14-01-2027, graduation, age 21-30'],
+    ['NABARD Assistant Manager (Grade-A)', '158 posts, last date 11-01-2027, graduation, age 21-30'],
+    ['PSPCL Clerk', '450 posts, last date 18-01-2027, graduation, age 18-37'],
+    ['OICL Administrative Officer (AO)', '596 posts, last date 12-01-2027, graduation, age 21-30'],
+    ['SEBI Grade-A Officer', '184 posts, notification soon'],
+    ['PSTCL Clerk, JE, HR & Accounts Officer', '637 posts, last date 04-02-2027, graduation, age as per notification'],
+    ['Salary, fee, exam pattern, selection', 'Given in each official notification'],
+  ],
+  eligibility: {
+    title: 'Eligibility & Age Limit for Each Job',
+    items: [
+      'UIIC Assistant: graduation, age 21 to 30 years.',
+      'NABARD Assistant Manager (Grade-A): graduation, age 21 to 30 years.',
+      'OICL Administrative Officer (AO): graduation, age 21 to 30 years.',
+      'PSPCL Clerk: graduation, age 18 to 37 years.',
+      'PSTCL Clerk, JE, HR and Accounts Officer: graduation as per the poster; age as per notification. Check post-wise qualification, as JE and Accounts posts may need specific degrees or diplomas.',
+      'SEBI Grade-A Officer: eligibility will come with the notification.',
+      'Age relaxation for reserved categories and the age cut-off date are given in each notification.',
+    ],
+  },
+  applySteps: [
+    'Pick the recruitments you are eligible for and note each last date.',
+    'Open the official website of each organisation and read the full notification.',
+    'Register with a working mobile number and email ID.',
+    'Fill in the online form, upload photo, signature and documents in the required format.',
+    'Pay the fee only through the official payment option.',
+    'Submit before the last date, never on the final day, and save the application and fee receipt.',
+  ],
+  documents: [
+    'Graduation degree or marksheets (and any post-specific degree or diploma)',
+    '10th certificate as date of birth proof',
+    'Aadhaar or other photo ID',
+    'Category, domicile, ex-serviceman or disability certificate, if applicable',
+    'Recent passport-size photograph and signature',
+    'Computer certificate or Punjabi qualification proof, if the notification asks for it',
+  ],
+  punjabi: {
+    title: 'ਜਨਵਰੀ 2027 ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ - ਪੰਜਾਬੀ ਵਿੱਚ ਜਾਣਕਾਰੀ',
+    items: [
+      'UIIC ਅਸਿਸਟੈਂਟ: 400 ਅਸਾਮੀਆਂ, ਆਖ਼ਰੀ ਮਿਤੀ 14-01-2027',
+      'NABARD ਅਸਿਸਟੈਂਟ ਮੈਨੇਜਰ (ਗ੍ਰੇਡ-ਏ): 158 ਅਸਾਮੀਆਂ, ਆਖ਼ਰੀ ਮਿਤੀ 11-01-2027',
+      'PSPCL ਕਲਰਕ: 450 ਅਸਾਮੀਆਂ, ਆਖ਼ਰੀ ਮਿਤੀ 18-01-2027, ਉਮਰ 18 ਤੋਂ 37 ਸਾਲ',
+      'OICL ਪ੍ਰਸ਼ਾਸਕੀ ਅਫਸਰ: 596 ਅਸਾਮੀਆਂ, ਆਖ਼ਰੀ ਮਿਤੀ 12-01-2027',
+      'SEBI ਗ੍ਰੇਡ-ਏ ਅਫਸਰ: 184 ਅਸਾਮੀਆਂ, ਨੋਟੀਫਿਕੇਸ਼ਨ ਜਲਦੀ',
+      'PSTCL ਕਲਰਕ, JE, HR ਅਤੇ ਅਕਾਊਂਟਸ ਅਫਸਰ: 637 ਅਸਾਮੀਆਂ, ਆਖ਼ਰੀ ਮਿਤੀ 04-02-2027',
+      'ਯੋਗਤਾ: ਗ੍ਰੈਜੂਏਸ਼ਨ',
+    ],
+  },
+  faqs: [
+    { question: 'Which government jobs are open in January 2027?', answer: 'UIIC Assistant (400), NABARD Assistant Manager Grade-A (158), PSPCL Clerk (450), OICL Administrative Officer (596), SEBI Grade-A Officer (184, notification soon) and PSTCL Clerk, JE, HR and Accounts Officer (637).' },
+    { question: 'How many total vacancies are there in January 2027?', answer: '2425 vacancies across the six recruitments, including 184 SEBI posts whose notification is awaited.' },
+    { question: 'What is the last date for UIIC Assistant Recruitment 2027?', answer: 'The last date is 14 January 2027. There are 400 vacancies, graduation is required and age is 21 to 30 years.' },
+    { question: 'What is the last date for NABARD Grade-A 2027?', answer: '11 January 2027, for 158 Assistant Manager (Grade-A) posts. Graduates aged 21 to 30 years can apply.' },
+    { question: 'What is the last date for PSPCL Clerk 2027?', answer: '18 January 2027, for 450 Clerk posts. Graduation is required and the age limit is 18 to 37 years.' },
+    { question: 'What is the last date for OICL AO Recruitment?', answer: '12 January 2027, for 596 Administrative Officer posts. Graduates aged 21 to 30 years can apply.' },
+    { question: 'When will the SEBI Grade-A notification come?', answer: 'The poster says "Notification Soon" for 184 SEBI Grade-A Officer vacancies. Watch the official SEBI website.' },
+    { question: 'What is the last date for PSTCL Recruitment 2027?', answer: '4 February 2027, for 637 posts including Clerk, JE, HR and Accounts Officer. The age limit is as per notification.' },
+    { question: 'Which jobs are best for Punjab candidates?', answer: 'PSPCL Clerk (450 posts) and PSTCL (637 posts) are Punjab-based. NABARD, OICL, UIIC and SEBI are open to graduates across India.' },
+    { question: 'Can a graduate apply for all of these jobs?', answer: 'Graduation is the listed qualification, but each post has its own age limit and conditions. Check the official notification, especially for PSTCL JE and Accounts posts.' },
+    { question: 'Which job has the earliest deadline?', answer: 'NABARD Grade-A on 11 January 2027, followed by OICL on 12 January and UIIC on 14 January.' },
+    { question: 'ਜਨਵਰੀ 2027 ਵਿੱਚ ਕਿਹੜੀਆਂ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ ਦੀ ਆਖ਼ਰੀ ਮਿਤੀ ਹੈ?', answer: 'NABARD 11 ਜਨਵਰੀ, OICL 12 ਜਨਵਰੀ, UIIC 14 ਜਨਵਰੀ, PSPCL 18 ਜਨਵਰੀ ਅਤੇ PSTCL 4 ਫਰਵਰੀ 2027।' },
+  ],
+  relatedLinks: [
+    { title: 'PSPCL Clerk Recruitment 2026', path: '/blog/pspcl-clerk-recruitment-2026', description: '450 clerk posts: eligibility, salary and exam pattern.' },
+    { title: 'Punjab Master Cadre Recruitment 2026', path: '/blog/punjab-master-cadre-recruitment-2026', description: '5051 posts with subject-wise vacancies.' },
+    { title: 'Punjab District Court Clerk Recruitment 2026', path: '/blog/punjab-district-court-clerk-recruitment-2026', description: 'Clerk recruitment guide for Punjab candidates.' },
+    { title: 'Test Series', path: '/test-series', description: 'Mock tests with subject-wise and full-length practice.' },
+  ],
+  disclaimer:
+    'These details are taken from a vacancy poster received by Elite Academy and may change. Elite Academy is not affiliated with UIIC, NABARD, PSPCL, OICL, SEBI, PSTCL or any government body; verify all details in each official notification before applying or paying any fee.',
+};
+
+export default function GovtVacanciesJanuary2027() {
+  return <PosterRecruitmentPage blog={blog} />;
+}
